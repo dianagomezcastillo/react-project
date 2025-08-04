@@ -1,0 +1,50 @@
+{
+  "vehiculosIngresados": [
+    {
+      "id": "1753998871569",
+      "VIN": "c",
+      "FECHA": "31-6-2025",
+      "HORA": "3:54:23 p.m.",
+      "Nombre del cliente": "c",
+      "Modelo del vehículo": "c",
+      "Marca del vehículo": "Hyundai",
+      "Año del modelo": 2023,
+      "Placas": "c",
+      "Teléfono del cliente": "c",
+      "Servicio a realizar": "c",
+      "Comentarios generales": "c"
+    },
+    {
+      "id": "1754091672060",
+      "VIN": "z",
+      "FECHA": "1-7-2025",
+      "HORA": "5:41:04 p.m.",
+      "Nombre del cliente": "z",
+      "Modelo del vehículo": "z",
+      "Marca del vehículo": "Nissan",
+      "Año del modelo": 2028,
+      "Placas": "z",
+      "Teléfono del cliente": "z",
+      "Servicio a realizar": "z",
+      "Comentarios generales": "z"
+    }
+  ],
+  "vehiculosInspeccionados": [
+    {
+      "id": "1753998816625",
+      "Luces frontales": "Cambio Recomendado",
+      "Luces posteriores": "Buen estado",
+      "VIN": "b",
+      "FECHA": "31-6-2025",
+      "HORA": "3:53:21 p.m.",
+      "Nombre del cliente": "b",
+      "Modelo del vehículo": "b",
+      "Marca del vehículo": "Nissan",
+      "Año del modelo": 2020,
+      "Placas": "b",
+      "Teléfono del cliente": "b",
+      "Servicio a realizar": "b",
+      "Comentarios generales": "b"
+    }
+  ]
+}
