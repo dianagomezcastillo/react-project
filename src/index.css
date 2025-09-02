@@ -1,6 +1,5 @@
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
   font-weight: 400;
 
   color-scheme: light dark;
@@ -29,11 +28,7 @@ body {
   place-items: center;
   min-width: 320px;
   min-height: 100vh;
-}
-
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
+  line-height: 1.5;
 }
 
 button {
@@ -139,4 +134,27 @@ button:focus-visible {
   padding: 25px 25px 0px 25px;
   justify-content: flex-end;
   gap: 50px;
+}
+
+:where(.css-dev-only-do-not-override-pjilya).ant-form-item
+  .ant-form-item-label
+  > label {
+  font-size: 1.5em;
+}
+
+:where(.css-dev-only-do-not-override-pjilya).ant-picker
+  .ant-picker-input
+  > input {
+  font-size: 0.75em;
+}
+
+:where(.css-dev-only-do-not-override-pjilya).ant-form-item
+  .ant-form-item-label
+  > label {
+  padding-top: 9px;
+}
+
+:where(.css-dev-only-do-not-override-pjilya).ant-btn {
+  padding: 2em;
+  border-radius: 20px;
 }
